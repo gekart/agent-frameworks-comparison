@@ -1,0 +1,3 @@
+llama-index-core
+llama-index-llms-bedrock-converse
+boto3
